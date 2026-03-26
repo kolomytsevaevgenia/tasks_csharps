@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9FFC46C3-FA44-6265-B6B1-9F403CB73B07}|Task-2-Figures\\Task-2-Figures.csproj|c:\\users\\adam\\source\\repos\\task-2-figures\\task-2-figures\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FFC46C3-FA44-6265-B6B1-9F403CB73B07}|Task-2-Figures\\Task-2-Figures.csproj|solutionrelative:task-2-figures\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FFC46C3-FA44-6265-B6B1-9F403CB73B07}|Task-2-Figures\\Task-2-Figures.csproj|c:\\users\\adam\\source\\repos\\task-2-figures\\task-2-figures\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9FFC46C3-FA44-6265-B6B1-9F403CB73B07}|Task-2-Figures\\Task-2-Figures.csproj|solutionrelative:task-2-figures\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FFC46C3-FA44-6265-B6B1-9F403CB73B07}|Task-2-Figures\\Task-2-Figures.csproj|c:\\users\\adam\\source\\repos\\task-2-figures\\task-2-figures\\model\\ellipse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FFC46C3-FA44-6265-B6B1-9F403CB73B07}|Task-2-Figures\\Task-2-Figures.csproj|solutionrelative:task-2-figures\\model\\ellipse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FFC46C3-FA44-6265-B6B1-9F403CB73B07}|Task-2-Figures\\Task-2-Figures.csproj|c:\\users\\adam\\source\\repos\\task-2-figures\\task-2-figures\\viewmodel\\figureviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FFC46C3-FA44-6265-B6B1-9F403CB73B07}|Task-2-Figures\\Task-2-Figures.csproj|solutionrelative:task-2-figures\\viewmodel\\figureviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FFC46C3-FA44-6265-B6B1-9F403CB73B07}|Task-2-Figures\\Task-2-Figures.csproj|c:\\users\\adam\\source\\repos\\task-2-figures\\task-2-figures\\model\\polygon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FFC46C3-FA44-6265-B6B1-9F403CB73B07}|Task-2-Figures\\Task-2-Figures.csproj|solutionrelative:task-2-figures\\model\\polygon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FFC46C3-FA44-6265-B6B1-9F403CB73B07}|Task-2-Figures\\Task-2-Figures.csproj|c:\\users\\adam\\source\\repos\\task-2-figures\\task-2-figures\\model\\line.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FFC46C3-FA44-6265-B6B1-9F403CB73B07}|Task-2-Figures\\Task-2-Figures.csproj|solutionrelative:task-2-figures\\model\\line.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FFC46C3-FA44-6265-B6B1-9F403CB73B07}|Task-2-Figures\\Task-2-Figures.csproj|c:\\users\\adam\\source\\repos\\task-2-figures\\task-2-figures\\model\\vector2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FFC46C3-FA44-6265-B6B1-9F403CB73B07}|Task-2-Figures\\Task-2-Figures.csproj|solutionrelative:task-2-figures\\model\\vector2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FFC46C3-FA44-6265-B6B1-9F403CB73B07}|Task-2-Figures\\Task-2-Figures.csproj|c:\\users\\adam\\source\\repos\\task-2-figures\\task-2-figures\\model\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FFC46C3-FA44-6265-B6B1-9F403CB73B07}|Task-2-Figures\\Task-2-Figures.csproj|solutionrelative:task-2-figures\\model\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FFC46C3-FA44-6265-B6B1-9F403CB73B07}|Task-2-Figures\\Task-2-Figures.csproj|c:\\users\\adam\\source\\repos\\task-2-figures\\task-2-figures\\model\\figure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FFC46C3-FA44-6265-B6B1-9F403CB73B07}|Task-2-Figures\\Task-2-Figures.csproj|solutionrelative:task-2-figures\\model\\figure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 320,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FigureViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\Task-2-Figures\\ViewModel\\FigureViewModel.cs",
+              "RelativeDocumentMoniker": "Task-2-Figures\\ViewModel\\FigureViewModel.cs",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\Task-2-Figures\\ViewModel\\FigureViewModel.cs",
+              "RelativeToolTip": "Task-2-Figures\\ViewModel\\FigureViewModel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T21:57:25.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Ellipse.cs",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\Task-2-Figures\\Model\\Ellipse.cs",
+              "RelativeDocumentMoniker": "Task-2-Figures\\Model\\Ellipse.cs",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\Task-2-Figures\\Model\\Ellipse.cs",
+              "RelativeToolTip": "Task-2-Figures\\Model\\Ellipse.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCUAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T21:37:33.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Polygon.cs",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\Task-2-Figures\\Model\\Polygon.cs",
+              "RelativeDocumentMoniker": "Task-2-Figures\\Model\\Polygon.cs",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\Task-2-Figures\\Model\\Polygon.cs",
+              "RelativeToolTip": "Task-2-Figures\\Model\\Polygon.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwB4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T21:37:16.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Line.cs",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\Task-2-Figures\\Model\\Line.cs",
+              "RelativeDocumentMoniker": "Task-2-Figures\\Model\\Line.cs",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\Task-2-Figures\\Model\\Line.cs",
+              "RelativeToolTip": "Task-2-Figures\\Model\\Line.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T21:35:34.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Vector2.cs",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\Task-2-Figures\\Model\\Vector2.cs",
+              "RelativeDocumentMoniker": "Task-2-Figures\\Model\\Vector2.cs",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\Task-2-Figures\\Model\\Vector2.cs",
+              "RelativeToolTip": "Task-2-Figures\\Model\\Vector2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T21:30:27.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Point.cs",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\Task-2-Figures\\Model\\Point.cs",
+              "RelativeDocumentMoniker": "Task-2-Figures\\Model\\Point.cs",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\Task-2-Figures\\Model\\Point.cs",
+              "RelativeToolTip": "Task-2-Figures\\Model\\Point.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T21:27:05.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Figure.cs",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\Task-2-Figures\\Model\\Figure.cs",
+              "RelativeDocumentMoniker": "Task-2-Figures\\Model\\Figure.cs",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\Task-2-Figures\\Model\\Figure.cs",
+              "RelativeToolTip": "Task-2-Figures\\Model\\Figure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T21:26:34.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\Task-2-Figures\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Task-2-Figures\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\Task-2-Figures\\MainWindow.xaml",
+              "RelativeToolTip": "Task-2-Figures\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-24T21:23:19.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\Task-2-Figures\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Task-2-Figures\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\Task-2-Figures\\Task-2-Figures\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Task-2-Figures\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T21:23:18.65Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

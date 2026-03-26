@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Adam\\source\\repos\\Task-1-Dict\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A50B4062-E778-8C94-304E-8A856C07C8D5}|Task-1-Dict\\Task-1-Dict.csproj|c:\\users\\adam\\source\\repos\\task-1-dict\\task-1-dict\\model\\dictionarymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A50B4062-E778-8C94-304E-8A856C07C8D5}|Task-1-Dict\\Task-1-Dict.csproj|solutionrelative:task-1-dict\\model\\dictionarymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A50B4062-E778-8C94-304E-8A856C07C8D5}|Task-1-Dict\\Task-1-Dict.csproj|c:\\users\\adam\\source\\repos\\task-1-dict\\task-1-dict\\viewmodel\\dictionaryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A50B4062-E778-8C94-304E-8A856C07C8D5}|Task-1-Dict\\Task-1-Dict.csproj|solutionrelative:task-1-dict\\viewmodel\\dictionaryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A50B4062-E778-8C94-304E-8A856C07C8D5}|Task-1-Dict\\Task-1-Dict.csproj|c:\\users\\adam\\source\\repos\\task-1-dict\\task-1-dict\\task-1-dict.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A50B4062-E778-8C94-304E-8A856C07C8D5}|Task-1-Dict\\Task-1-Dict.csproj|solutionrelative:task-1-dict\\task-1-dict.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A50B4062-E778-8C94-304E-8A856C07C8D5}|Task-1-Dict\\Task-1-Dict.csproj|c:\\users\\adam\\source\\repos\\task-1-dict\\task-1-dict\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A50B4062-E778-8C94-304E-8A856C07C8D5}|Task-1-Dict\\Task-1-Dict.csproj|solutionrelative:task-1-dict\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A50B4062-E778-8C94-304E-8A856C07C8D5}|Task-1-Dict\\Task-1-Dict.csproj|c:\\users\\adam\\source\\repos\\task-1-dict\\task-1-dict\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A50B4062-E778-8C94-304E-8A856C07C8D5}|Task-1-Dict\\Task-1-Dict.csproj|solutionrelative:task-1-dict\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A50B4062-E778-8C94-304E-8A856C07C8D5}|Task-1-Dict\\Task-1-Dict.csproj|c:\\users\\adam\\source\\repos\\task-1-dict\\task-1-dict\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A50B4062-E778-8C94-304E-8A856C07C8D5}|Task-1-Dict\\Task-1-Dict.csproj|solutionrelative:task-1-dict\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 320,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DictionaryModel.cs",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\Task-1-Dict\\Task-1-Dict\\Model\\DictionaryModel.cs",
+              "RelativeDocumentMoniker": "Task-1-Dict\\Model\\DictionaryModel.cs",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\Task-1-Dict\\Task-1-Dict\\Model\\DictionaryModel.cs",
+              "RelativeToolTip": "Task-1-Dict\\Model\\DictionaryModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T20:06:11.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DictionaryViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\Task-1-Dict\\Task-1-Dict\\ViewModel\\DictionaryViewModel.cs",
+              "RelativeDocumentMoniker": "Task-1-Dict\\ViewModel\\DictionaryViewModel.cs",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\Task-1-Dict\\Task-1-Dict\\ViewModel\\DictionaryViewModel.cs",
+              "RelativeToolTip": "Task-1-Dict\\ViewModel\\DictionaryViewModel.cs",
+              "ViewState": "AgIAALAAAAAAAAAAAAA5wF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T19:41:05.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Task-1-Dict.csproj",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\Task-1-Dict\\Task-1-Dict\\Task-1-Dict.csproj",
+              "RelativeDocumentMoniker": "Task-1-Dict\\Task-1-Dict.csproj",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\Task-1-Dict\\Task-1-Dict\\Task-1-Dict.csproj",
+              "RelativeToolTip": "Task-1-Dict\\Task-1-Dict.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-24T19:18:51.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\Task-1-Dict\\Task-1-Dict\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Task-1-Dict\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\Task-1-Dict\\Task-1-Dict\\App.xaml.cs",
+              "RelativeToolTip": "Task-1-Dict\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T19:18:46.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\Task-1-Dict\\Task-1-Dict\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Task-1-Dict\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\Task-1-Dict\\Task-1-Dict\\MainWindow.xaml",
+              "RelativeToolTip": "Task-1-Dict\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-24T19:17:21.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Adam\\source\\repos\\Task-1-Dict\\Task-1-Dict\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Task-1-Dict\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Adam\\source\\repos\\Task-1-Dict\\Task-1-Dict\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Task-1-Dict\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T19:17:20.394Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
